@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.mp4
+*.u8
+/frontend/
+/mediamtx
+eval/results/
+uv.lock
